@@ -11,7 +11,6 @@ const services = [
   { icon: '/icons/fault.svg', title: 'Fault Finding', desc: 'Diagnostic testing to locate and resolve electrical faults' },
   { icon: '/icons/ev.svg', title: 'EV Charger Installation', desc: 'Home electric vehicle charging point installation' },
   { icon: '/icons/lighting.svg', title: 'Lighting', desc: 'Indoor, outdoor, and decorative lighting design and fitting' },
-  { icon: '/icons/pat.svg', title: 'PAT Testing', desc: 'Portable appliance testing for homes and businesses' },
   { icon: '/icons/emergency.svg', title: 'Emergency Callouts', desc: '24/7 emergency electrical repair service' },
   { icon: '/icons/smart.svg', title: 'Smart Home Installation', desc: 'Smart switches, thermostats, and automation systems' },
 ]
@@ -36,7 +35,7 @@ function App() {
       <nav className="nav">
         <div className="nav-inner">
           <div className="nav-logo">
-            Coventry<span>Sparks</span>
+            Grove<span>Electrical</span>
           </div>
           <button
             className="nav-toggle"
@@ -206,7 +205,7 @@ function App() {
           <a href={TEL_LINK} className="footer-phone">{PHONE_DISPLAY}</a>
           <span className="footer-text">Serving Coventry &amp; Warwickshire</span>
           <span className="footer-text">
-            &copy; {new Date().getFullYear()} CoventrySparks. All rights reserved.
+            &copy; {new Date().getFullYear()} Grove Electrical. All rights reserved.
           </span>
         </div>
       </footer>
@@ -248,13 +247,6 @@ function ServiceIcon({ name }: { name: string }) {
       return (
         <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M9 18h6" /><path d="M10 22h4" /><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" />
-        </svg>
-      )
-    case 'PAT Testing':
-      return (
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M9 3H5a2 2 0 0 0-2 2v4" /><path d="M15 3h4a2 2 0 0 1 2 2v4" /><path d="M9 21H5a2 2 0 0 1-2-2v-4" /><path d="M15 21h4a2 2 0 0 0 2-2v-4" />
-          <path d="M9 12l2 2 4-4" />
         </svg>
       )
     case 'Emergency Callouts':
